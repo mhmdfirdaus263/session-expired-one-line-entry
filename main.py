@@ -8,7 +8,7 @@ outside this repository.
 
 LINE = (
     "Your session has expired. Please log in again. "
-    "The form you spent an hour on forgot you faster than you forgot your password."
+    "The form you spent an hour on forgot you faster than your ex did."
 )
 
 
